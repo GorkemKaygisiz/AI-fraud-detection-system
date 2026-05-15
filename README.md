@@ -48,9 +48,11 @@
 
 ## 💡 RESULTS
 
-Precision:0.6535
-Recall:0.8469
-F1-Score:0.7378
+| Metric | Score |
+| :--- | :--- |
+| **Precision** | 0.6535 |
+| **Recall** | 0.8469 |
+| **F1-Score** | 0.7378 |
 
 * This means model catches about 84% of all fraud transactions.
 ## ⚠️ WARNING
